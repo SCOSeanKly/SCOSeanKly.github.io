@@ -80,7 +80,7 @@
 
     <div class="content">
         <h1>Privacy Policy</h1>
-        <p class="meta">Last updated: Mon 22 Sep 2025</p>
+        <p class="meta">Last updated: Tue 1 Dec 2026</p>
 
         <p>This Privacy Policy applies to all mobile apps, websites, and services published by <strong>Show Creative</strong> (“we,” “our,” or “us”). We build privacy-respectful products and collect only the information necessary for each feature to work. Some of our apps collect no personal data at all; if a specific app needs data (for example, a photo you upload to generate an avatar), that collection is limited to the feature you choose to use.</p>
 
@@ -90,6 +90,11 @@
             <a href="#use">How We Use Information</a>, 
             <a href="#sharing">Sharing &amp; Disclosure</a>, and 
             <a href="#retention">Data Retention &amp; Deletion</a>.
+        </div>
+
+        <div class="note">
+            <strong>Nuke Keyboard (iPhone and Android):</strong> keyboard, typing, microphone and AI provider details are in
+            <a href="#nuke-keyboard">Nuke Keyboard</a>.
         </div>
 
         <h2 id="collection" class="anchor">1) Information We May Collect</h2>
@@ -112,6 +117,11 @@
             <li>If you email us for support, we may receive your email address and any information you include.</li>
         </ul>
 
+        <h3 class="anchor">D. Keyboard Input (Nuke Keyboard)</h3>
+        <ul>
+            <li>Nuke Keyboard processes what you type on your device to correct it and suggest words. We do not receive it. See <a href="#nuke-keyboard">Nuke Keyboard</a>.</li>
+        </ul>
+
         <h2 id="use" class="anchor">2) How We Use Information</h2>
         <ul>
             <li>To operate the specific feature you selected (e.g., generating an avatar from your uploaded photo).</li>
@@ -124,6 +134,7 @@
         <ul>
             <li>We <strong>never sell</strong> personal data.</li>
             <li>For features like AI image generation, your photo may be shared <em>only</em> with the chosen third-party processor (e.g., OpenAI or Google Gemini) for one-time processing to deliver the result to you.</li>
+            <li>In Nuke Keyboard, text is sent to an AI provider only if you connect your own provider and key, and it goes directly from your device to that provider. See <a href="#nuke-keyboard">Nuke Keyboard</a>.</li>
             <li>We may use service providers for hosting, delivery, diagnostics, or support. They act on our instructions and are bound by appropriate confidentiality and data-processing terms.</li>
         </ul>
 
@@ -134,19 +145,63 @@
             <li><strong>Support emails</strong> are kept only as long as necessary to address your inquiry and for reasonable record-keeping.</li>
         </ul>
 
-        <h2 id="website-analytics" class="anchor">5) Website Analytics</h2>
+        <h2 id="nuke-keyboard" class="anchor">5) Nuke Keyboard</h2>
+        <p>This section covers Nuke Keyboard on iPhone and Android, including its companion app. Where it differs from the general sections above, this section applies.</p>
+
+        <h3 class="anchor">What you type</h3>
+        <ul>
+            <li>Nuke Keyboard reads the keys you press and the text around the cursor so it can correct words, suggest the next word and proofread sentences. This happens <strong>on your device</strong>.</li>
+            <li>The words it learns from your typing, your own word list (My Words) and your Quick Text phrases are stored <strong>only on your device</strong>. On iPhone, they and your settings can sync between your own devices through <strong>your iCloud account</strong>; we cannot see them.</li>
+            <li>We do <strong>not</strong> receive, store, sell or use what you type for advertising or training.</li>
+            <li>Nuke Keyboard never learns from, corrects or proofreads <strong>password fields</strong>, so they are never sent to an AI provider. It also does not learn from fields that ask keyboards not to, such as private or incognito browser tabs. On iPhone, the system uses its own keyboard for passwords.</li>
+        </ul>
+
+        <h3 class="anchor">Proofreading and your own AI provider</h3>
+        <ul>
+            <li>By default, proofreading uses the on-device model built into your phone where one is available (Apple's on-device model on iPhone; Google's Gemini Nano through ML Kit on supported Android phones). Your text does not leave the device.</li>
+            <li>You can choose to connect your own AI provider (Anthropic, OpenAI, or a provider you specify) with your own API key. If you do, the sentence being checked is sent <strong>directly from your device to that provider</strong> over an encrypted connection, and is handled under that provider's own privacy policy and terms. It is <strong>not</strong> sent to us.</li>
+            <li>Your API key is stored encrypted on your device (the iPhone Keychain, or the Android Keystore). It is never synced or sent to us.</li>
+            <li>On iPhone, connecting a provider requires turning on Allow Full Access for the keyboard.</li>
+        </ul>
+
+        <h3 class="anchor">Microphone and dictation</h3>
+        <ul>
+            <li>Nuke Keyboard uses the microphone <strong>only while you hold dictation open</strong>.</li>
+            <li>Speech is turned into text <strong>on your device</strong>, by your phone's own speech recogniser or by the optional Parakeet model, which runs entirely on the device. <strong>Audio is never sent to us</strong> and is not stored.</li>
+            <li>If you turn on Tidy and have connected an AI provider, the transcribed <em>text</em> (never the audio) is sent to that provider to remove filler words and add punctuation. Otherwise tidying happens on the device.</li>
+        </ul>
+
+        <h3 class="anchor">Downloads</h3>
+        <ul>
+            <li>If you choose the Parakeet dictation model, it is downloaded from Hugging Face (huggingface.co). As with any download, Hugging Face can see your IP address. No typing or audio is sent.</li>
+        </ul>
+
+        <h3 class="anchor">Analytics and third-party SDKs</h3>
+        <ul>
+            <li>Nuke Keyboard has <strong>no account, no advertising and no analytics</strong> of its own.</li>
+            <li>On Android, the on-device proofreading feature uses Google's ML Kit, which sends Google diagnostic information: device model and OS version, app package and version, performance and error metrics, configured languages, and a per-installation identifier. It does <strong>not</strong> include what you type. See Google's <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a>.</li>
+            <li>On iPhone, Apple may share crash reports with us if you have chosen to share analytics with app developers in your device settings.</li>
+        </ul>
+
+        <h3 class="anchor">Deleting your data</h3>
+        <ul>
+            <li>Everything Nuke Keyboard keeps is on your device (and, on iPhone, in your own iCloud account if sync is on). You can clear your words and phrases in the app, remove your API key in the AI Provider settings, and remove the Parakeet model in the Dictation settings.</li>
+            <li>Uninstalling the app removes all of its data from the device.</li>
+        </ul>
+
+        <h2 id="website-analytics" class="anchor">6) Website Analytics</h2>
         <p>Our public website may use basic analytics to measure aggregate traffic and performance. This does not involve the contents of your photos. You can adjust cookie/analytics preferences via your browser settings.</p>
 
-        <h2 id="children" class="anchor">6) Children’s Privacy</h2>
+        <h2 id="children" class="anchor">7) Children’s Privacy</h2>
         <p>Our apps and services are not directed to children under 13, and we do not knowingly collect personal information from children under 13.</p>
 
-        <h2 id="your-rights" class="anchor">7) Your Rights &amp; Choices</h2>
+        <h2 id="your-rights" class="anchor">8) Your Rights &amp; Choices</h2>
         <p>You may request access, correction, or deletion of personal information we hold about you by contacting us at <a href="mailto:showcreative@icloud.com">showcreative@icloud.com</a>. For app data that resides only on your device, you can delete it by uninstalling the app.</p>
 
-        <h2 id="changes" class="anchor">8) Changes to This Privacy Policy</h2>
+        <h2 id="changes" class="anchor">9) Changes to This Privacy Policy</h2>
         <p>We may update this Privacy Policy from time to time. We will post the new version on this page and update the “Last updated” date.</p>
 
-        <h2 id="contact" class="anchor">9) Contact Us</h2>
+        <h2 id="contact" class="anchor">10) Contact Us</h2>
         <p>If you have any questions about this Privacy Policy or our data practices, please contact us:</p>
         <p><strong>Email:</strong> <a href="mailto:showcreative@icloud.com">showcreative@icloud.com</a></p>
 
@@ -155,12 +210,13 @@
             Collection: <a href="#photos-face-data">User-Provided Content (Photos &amp; Face Data)</a><br>
             Use: <a href="#use">How We Use Information</a><br>
             Sharing/Disclosure: <a href="#sharing">Sharing &amp; Disclosure</a><br>
-            Retention: <a href="#retention">Data Retention &amp; Deletion</a>
+            Retention: <a href="#retention">Data Retention &amp; Deletion</a><br>
+            Nuke Keyboard (keyboard input, microphone, AI providers): <a href="#nuke-keyboard">Nuke Keyboard</a>
         </div>
     </div>
 
     <footer class="footer">
-        <p>&copy; 2025 Show Creative. All rights reserved.</p>
+        <p>&copy; 2026 Show Creative. All rights reserved.</p>
         <p><a href="index.html">Home</a> | <a href="terms-of-use.html">Terms of Use</a></p>
     </footer>
 </body>
